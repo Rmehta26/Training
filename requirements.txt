@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+peft
+evaluate
+rouge_score
+sacrebleu
+chromadb
+streamlit
+numpy
+nltk
+bitsandbytes
+accelerate
